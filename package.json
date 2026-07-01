@@ -1,0 +1,26 @@
+{
+  "name": "beam-statics-calc",
+  "version": "0.4.2",
+  "author": "Owen Pryce",
+  "description": "Closed-form reactions, moments and deflections for simply supported and cantilever beams.",
+  "keywords": [
+    "beam",
+    "statics",
+    "structural",
+    "deflection",
+    "bending-moment",
+    "engineering"
+  ],
+  "license": "BSD-3-Clause",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "engines": {
+    "node": ">=16"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
